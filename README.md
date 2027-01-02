@@ -38,7 +38,9 @@ I’m building PassGuard, a Python password strength checker. My first milestone
 
 ## Training and credentials
 
-- **TryHackMe** · 70+ rooms completed, including the Pre Security path.
+- **TryHackMe** · 84+ rooms completed, including the Pre Security path.
+  - Advent of Cyber 2026 · 24/24 rooms · Certificate ID `THM-EP42IWFF5G`
+  - Advent of Cyber 2026 SideQuest · 10/10 challenges · Certificate ID `THM-KF8JQUDPX3`
 - **Hack The Box Academy** · Completed all 28 modules of the [Penetration Tester path](https://github.com/zeshanalioffical00-lab/HTB-CPTS-Portfolio) in preparation for the CPTS exam.
 - **Google** · Cybersecurity Professional Certificate, May 2026.
 - **DigiSkills** · [Artificial Intelligence Using Python](https://github.com/zeshanalioffical00-lab/zeshanalioffical00-lab/blob/main/Zeshan_Ali_DigiSkills_Artificial_Intelligence_Using_Python.pdf), July 2026.
